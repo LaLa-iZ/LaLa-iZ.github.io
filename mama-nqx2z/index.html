@@ -440,8 +440,8 @@ $('#items').addEventListener('click', e => {
 /* ============ 3. содержимое вещей ============ */
 const PAGES = {
   photos: () => `<h3>Конверт с фотографиями</h3><div class="pics">${CFG.photos.map(([f, c], i) => `<div class="pol ${CFG.wide.includes(f) ? 'wide' : ''}" style="--r:${[-2, 1.5, -1, 2][i % 4]}deg">${f.endsWith('.mp4') ? `<video src="img/${f}" poster="img/boat.jpg" playsinline muted loop autoplay controls preload="metadata"></video>` : `<img src="img/${f}" alt="" loading="lazy">`}<b>${c}</b></div>`).join('')}</div>`,
-  me: () => `<h3>Записка от Насти</h3><div class="sub">из Москвы</div><div class="note">${CFG.noteMe.map(p => `<p>${p}</p>`).join('')}</div>`,
-  sis: () => `<h3>Записка от Вари</h3><div class="sub">из соседней комнаты — но тоже в посылку</div><div class="note sis">${CFG.noteSis.map(p => `<p>${p}</p>`).join('')}</div>`,
+  me: () => `<h3>Записка от Насти</h3><div class="sub">из Москвы, с любовью</div><div class="note">${CFG.noteMe.map(p => `<p>${p}</p>`).join('')}</div>`,
+  sis: () => `<h3>Записка от Вари</h3><div class="sub">из соседней комнаты, с большой любовью</div><div class="note sis">${CFG.noteSis.map(p => `<p>${p}</p>`).join('')}</div>`,
   card: () => `<h3>Открытка из букета</h3><div class="sub">от Насти и Вари</div><div class="note">${CFG.card.map(p => `<p>${p}</p>`).join('')}</div>`,
   scroll: () => `<h3>Свиток «Спасибо»</h3><div class="roll">${CFG.thanks.map(([h, rows]) => `<div class="rh">${h}</div>${rows.map(r => `<div class="rr">${r}</div>`).join('')}`).join('')}<div class="rend">…и ещё бесконечно много всего. Этот свиток не помещается ни в коробку, ни на экран — как и наша благодарность тебе 💐</div><div class="rlove">Мама, мы тебя очень любим! Спасибо тебе огромное!!! ❤️</div></div>`,
   medal: () => `<h3 class="mid">Золото — маме</h3><div class="sub mid">медаль самой лучшей мамы на свете</div><div class="medalBig">🥇</div><div class="medalTxt">${CFG.medal.map(p => `<p>${p}</p>`).join('')}</div>`,
